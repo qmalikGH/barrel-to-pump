@@ -17,6 +17,15 @@ The owner, Q, is building this as a portfolio project and wants to understand ev
 9. Some files are Q's own work. They start with the comment `owner: Q`. Review them and give hints. Do not rewrite them unless he asks.
 10. `LOGBOOK.md` is Q's. Do not edit it.
 
+## Who writes what
+
+- Q writes simple Python things himself. In the plan, say what you consider simple. Q chooses.
+- When a work package has several Python files, Q writes one of them and you write the rest. Q reviews your files in the pull request.
+- In the plan, propose which file is Q's. Q chooses.
+- When a work package has only one Python file and it is not simple, propose in the plan who writes it. Q chooses.
+- Q's level: the CS50 Python course is done, the CS50 SQL course is in progress. You may still propose a harder file for Q, but then you must coach him properly.
+- Even so, Q's main part is reviewing the code.
+
 ## Git
 
 - Never commit to `main`. Branch names: `pkg/NNN-short-name`, matching the spec number.
