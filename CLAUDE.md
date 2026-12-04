@@ -58,4 +58,8 @@ The owner, Q, is building this as a portfolio project and wants to understand ev
 
 ## Commands
 
-To be filled in by package 000: setup, test, lint.
+Run from the repository root.
+
+- Setup: `python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`
+- Test: `.venv/bin/pytest`
+- Lint: `.venv/bin/ruff check . && .venv/bin/ruff format --check .`

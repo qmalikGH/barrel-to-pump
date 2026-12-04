@@ -1,6 +1,6 @@
 # 000 Setup
 
-Status: draft
+Status: done
 
 ## Goal
 
@@ -47,7 +47,11 @@ GitHub Actions is already part of the stack for schedules, so using it for the c
 
 ## How to check
 
-The three commands depend on the decisions below. This section gets the exact commands before the status changes to "approved".
+The three commands:
+
+- Setup: `python3 -m venv .venv && .venv/bin/python -m pip install -r requirements.txt`
+- Test: `.venv/bin/pytest`
+- Lint: `.venv/bin/ruff check . && .venv/bin/ruff format --check .`
 
 Steps 1 to 4 and 7 to 8 run in a fresh clone. Steps 5 and 6 are on GitHub.
 
@@ -74,9 +78,13 @@ The recommended choice comes first. Q decides.
 | Linter and formatter | `ruff` | One tool does both jobs, with one configuration | `flake8` and `black`: two tools, two configurations |
 | Python version | 3.14, the version installed on Q's machine | The same version locally and in the workflow avoids "works on my machine" | 3.13, if a library needed later does not support 3.14 |
 
+Decided by Q on 2026-12-04: the recommended choice in all four rows.
+
 ## Open questions
 
 1. What does the first test check? There is no project code yet. Proposal: it checks that the running Python version is the agreed one. That is a real check (it catches a wrong environment) and it needs no invented code. The other option is a small helper function that a later package needs, but no spec asks for one yet.
+
+   Answered by Q on 2026-12-04: the first test checks that the running Python version is 3.14.
 
 ## New concepts
 

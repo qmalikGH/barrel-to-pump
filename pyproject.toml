@@ -1,0 +1,9 @@
+# Settings for the tools listed in requirements.txt.
+
+[tool.ruff]
+# Check and format the code as Python 3.14 code.
+target-version = "py314"
+
+[tool.pytest.ini_options]
+# Look for tests only in the tests/ folder.
+testpaths = ["tests"]
